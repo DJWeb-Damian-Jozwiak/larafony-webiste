@@ -63,7 +63,7 @@ class DocsController extends Controller
             return $this->render('errors.404', [
                 'title' => '404 - Page Not Found',
                 'description' => 'The requested documentation page was not found.',
-            ]);
+            ])->withStatus(404);
         }
 
         return $this->render('markdown-docs', [
@@ -90,7 +90,7 @@ class DocsController extends Controller
             return $this->render('errors.404', [
                 'title' => '404 - Page Not Found',
                 'description' => 'The requested bridge documentation was not found.',
-            ]);
+            ])->withStatus(404);
         }
 
         return $this->render('markdown-docs', [
