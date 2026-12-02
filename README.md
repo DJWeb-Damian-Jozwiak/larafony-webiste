@@ -6,7 +6,7 @@ The official landing page and documentation for [Larafony Framework](https://git
 
 **https://larafony.com**
 
-Experience a modern PHP 8.5 framework in action. This website showcases Larafony's capabilities while serving as comprehensive documentation for developers.
+Experience a modern PHP 8.6 framework in action. This website showcases Larafony's capabilities while serving as comprehensive documentation for developers.
 
 ## 📖 What's Inside
 
@@ -14,7 +14,7 @@ Experience a modern PHP 8.5 framework in action. This website showcases Larafony
 - **📚 Interactive Documentation** - Complete guides covering:
   - Controllers & Routing (with model binding)
   - Models & Relationships (BelongsTo, HasMany, BelongsToMany)
-  - DTO Validation (all 13 attributes + PHP 8.5 features)
+  - DTO Validation (all 13 attributes + PHP 8.6 features)
   - Middleware (PSR-15)
   - Application Bootstrap
   - Project Structure
@@ -22,7 +22,7 @@ Experience a modern PHP 8.5 framework in action. This website showcases Larafony
 
 ## ⚡ Tech Stack
 
-- **[Larafony Framework](https://github.com/DJWeb-Damian-Jozwiak/larafony)** - Modern PHP 8.5 framework
+- **[Larafony Framework](https://github.com/DJWeb-Damian-Jozwiak/larafony)** - Modern PHP 8.6 framework
 - **Blade Templates** - Custom components with slots
 - **PSR-7 HTTP** - Request/Response handling
 - **PSR-15 Middleware** - Clean middleware stack
@@ -43,7 +43,7 @@ This website showcases real-world usage of Larafony features:
 ## 🚀 Local Development
 
 ### Requirements
-- PHP ≥ 8.5
+- PHP ≥ 8.6
 - Composer
 - MySQL/PostgreSQL/SQLite (for demo database)
 
@@ -68,7 +68,7 @@ cp .env.example .env
 # DB_PASSWORD=your_password
 
 # Start development server
-php8.5 -S localhost:8000 -t public
+php8.6 -S localhost:8000 -t public
 ```
 
 Visit http://localhost:8000 🎉
@@ -151,7 +151,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 This website is built using Larafony Framework and serves as both documentation and a real-world example of the framework's capabilities.
 
-**Built with ❤️ using Larafony Framework + PHP 8.5**
+**Built with ❤️ using Larafony Framework + PHP 8.6**
 
 ---
 

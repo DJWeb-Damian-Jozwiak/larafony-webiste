@@ -9,8 +9,8 @@ use Larafony\Framework\View\Component;
 class Layout extends Component
 {
     public function __construct(
-        public readonly string $title = 'Larafony Framework - Modern PHP 8.5 Framework',
-        public readonly string $description = 'Larafony is a modern PHP 8.5 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.',
+        public readonly string $title = 'Larafony Framework - Modern PHP 8.6 Framework',
+        public readonly string $description = 'Larafony is a modern PHP 8.6 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.',
     ) {
     }
 

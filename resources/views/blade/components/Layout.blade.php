@@ -6,24 +6,24 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
     <!-- SEO Meta Tags -->
-    <title>{{ $title ?? 'Larafony Framework - Modern PHP 8.5 Framework' }}</title>
-    <meta name="description" content="{{ $description ?? 'Larafony is a modern PHP 8.5 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.' }}">
-    <meta name="keywords" content="Larafony, PHP 8.5, Framework, PSR, Modern PHP, Attribute-based, ORM, Blade Templates, Middleware, Type-safe">
+    <title>{{ $title ?? 'Larafony Framework - Modern PHP 8.6 Framework' }}</title>
+    <meta name="description" content="{{ $description ?? 'Larafony is a modern PHP 8.6 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.' }}">
+    <meta name="keywords" content="Larafony, PHP 8.6, Framework, PSR, Modern PHP, Attribute-based, ORM, Blade Templates, Middleware, Type-safe">
     <meta name="author" content="Larafony">
     <link rel="canonical" href="https://larafony.com{{ $_SERVER['REQUEST_URI'] ?? '/' }}">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://larafony.com/">
-    <meta property="og:title" content="{{ $title ?? 'Larafony Framework - Modern PHP 8.5 Framework' }}">
-    <meta property="og:description" content="{{ $description ?? 'Larafony is a modern PHP 8.5 framework built for clarity, not complexity.' }}">
+    <meta property="og:title" content="{{ $title ?? 'Larafony Framework - Modern PHP 8.6 Framework' }}">
+    <meta property="og:description" content="{{ $description ?? 'Larafony is a modern PHP 8.6 framework built for clarity, not complexity.' }}">
     <meta property="og:image" content="/logo.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://larafony.com/">
-    <meta property="twitter:title" content="{{ $title ?? 'Larafony Framework - Modern PHP 8.5 Framework' }}">
-    <meta property="twitter:description" content="{{ $description ?? 'Larafony is a modern PHP 8.5 framework built for clarity, not complexity.' }}">
+    <meta property="twitter:title" content="{{ $title ?? 'Larafony Framework - Modern PHP 8.6 Framework' }}">
+    <meta property="twitter:description" content="{{ $description ?? 'Larafony is a modern PHP 8.6 framework built for clarity, not complexity.' }}">
     <meta property="twitter:image" content="/logo.png">
 
     <!-- Favicon -->

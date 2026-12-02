@@ -10,7 +10,7 @@ class DocsLayout extends Component
 {
     public function __construct(
         public readonly string $title = 'Documentation - Larafony Framework',
-        public readonly string $description = 'Complete documentation for Larafony Framework - Modern PHP 8.5 framework',
+        public readonly string $description = 'Complete documentation for Larafony Framework - Modern PHP 8.6 framework',
     ) {}
 
     protected function getView(): string

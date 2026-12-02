@@ -98,7 +98,7 @@
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
                     <p class="mb-0 text-white-50">
-                        Built with <i class="bi bi-heart-fill text-danger"></i> using Larafony Framework + PHP 8.5
+                        Built with <i class="bi bi-heart-fill text-danger"></i> using Larafony Framework + PHP 8.6
                     </p>
                 </div>
                 <div class="col-md-6 text-center text-md-end">

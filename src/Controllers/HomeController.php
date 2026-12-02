@@ -15,8 +15,8 @@ class HomeController extends Controller
     public function index(ServerRequestInterface $request): ResponseInterface
     {
         return $this->render('home', [
-            'title' => 'Larafony Framework - Modern PHP 8.5 Framework',
-            'description' => 'Larafony is a modern PHP 8.5 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.'
+            'title' => 'Larafony Framework - Modern PHP 8.6 Framework',
+            'description' => 'Larafony is a modern PHP 8.6 framework built for clarity, not complexity. PSR-compliant, attribute-based, and production-ready.'
         ]);
     }
 

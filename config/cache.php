@@ -15,7 +15,7 @@ return [
     |
     */
 
-    'default' => EnvReader::read('CACHE_DRIVER', 'redis'),
+    'default' => EnvReader::read('CACHE_DRIVER', 'file'),
 
     /*
     |--------------------------------------------------------------------------

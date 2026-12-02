@@ -18,7 +18,7 @@
                         <span class="gradient-text">Larafony Framework</span>
                     </h1>
                     <p class="lead mb-5 text-white-50" style="font-size: 1.5rem;">
-                        Modern PHP 8.5 framework — built for <strong>clarity</strong>, not complexity.
+                        Modern PHP 8.6 framework — built for <strong>clarity</strong>, not complexity.
                     </p>
                     <div class="d-flex gap-3 justify-content-center flex-wrap">
                         <a href="#getting-started" class="btn btn-gradient btn-lg">
@@ -26,6 +26,9 @@
                         </a>
                         <a href="/docs" class="btn btn-outline-light btn-lg">
                             <i class="bi bi-book me-2"></i>Documentation
+                        </a>
+                        <a href="#upgrading" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-arrow-up-circle me-2"></i>Upgrading to 3.0
                         </a>
                         <a href="/bridges" class="btn btn-outline-light btn-lg">
                             <i class="bi bi-plug me-2"></i>Bridges
@@ -74,7 +77,7 @@
                         </div>
                         <h3 class="h4 mb-3">Type-Safe DTOs</h3>
                         <p class="text-white-50">
-                            Leverage PHP 8.5 property hooks and attributes for automatic validation.
+                            Leverage PHP property hooks and attributes for automatic validation.
                             Type-safe data transfer with asymmetric visibility.
                         </p>
                     </div>
@@ -124,7 +127,7 @@
                         <div class="feature-icon">
                             <i class="bi bi-funnel-fill"></i>
                         </div>
-                        <h3 class="h4 mb-3">PHP 8.5 Pipes</h3>
+                        <h3 class="h4 mb-3">Pipes & Partial Application</h3>
                         <p class="text-white-50">
                             Clean data transformation pipelines using the pipe operator.
                             Transform data with readable, functional code.
@@ -466,15 +469,116 @@
 
                     <div class="alert alert-info border-0 mt-3" style="background: rgba(99, 102, 241, 0.15); color: #cbd5e1;">
                         <i class="bi bi-info-circle-fill me-2"></i>
-                        <strong>Requirements:</strong> PHP ≥ 8.5, Composer 2.9+, Node.js ≥ 22 (for full-feature demo), MySQL/PostgreSQL/SQLite
+                        <strong>Requirements:</strong> PHP ≥ 8.6, Composer 2.9+, Node.js ≥ 22 (for full-feature demo), MySQL/PostgreSQL/SQLite
                     </div>
 
                     <div class="alert alert-info border-0 mt-3" style="background: rgba(59, 130, 246, 0.15); color: #cbd5e1;">
                         <i class="bi bi-box-seam me-2"></i>
-                        <strong>Composer v2.9 Required:</strong> Larafony & PHP 8.5 require Composer v2.9+. If you get any deprecation warnings, simply run <code class="text-info">composer self-update</code>.<br>
+                        <strong>Composer v2.9 Required:</strong> Larafony & PHP 8.6 require Composer v2.9+. If you get any deprecation warnings, simply run <code class="text-info">composer self-update</code>.<br>
                         <small class="text-white-50 mt-2 d-block">
                             <strong>PS:</strong> Composer 2.9 can automatically not install vulnerable packages and automatically resolve conflicts in lock file, so it's highly recommended to update your Composer instance.
                         </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upgrading Section -->
+    <section id="upgrading" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title gradient-text">Upgrading to 3.0</h2>
+                <p class="section-subtitle">Larafony 3.0 runs on PHP 8.6 — here is what changes for your application</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-arrow-up-circle-fill"></i>
+                        </div>
+                        <h3 class="h4 mb-3">PHP 8.6 Required</h3>
+                        <p class="text-white-50">
+                            The framework uses partial function application, <code class="text-info">Time\Duration</code>
+                            and <code class="text-info">Io\Poll</code>. Larafony 2.x stays on PHP 8.5.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-sort-down"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Native SortDirection</h3>
+                        <p class="text-white-50">
+                            <code class="text-info">OrderDirection</code> is removed. <code class="text-info">orderBy()</code>
+                            takes PHP's built-in <code class="text-info">SortDirection::Ascending</code> / <code class="text-info">Descending</code>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-robot"></i>
+                        </div>
+                        <h3 class="h4 mb-3">MCP SDK 0.10</h3>
+                        <p class="text-white-50">
+                            The HTTP endpoint needs an access token and a list of allowed hosts.
+                            Discovery scans <code class="text-info">src</code> only.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-window-stack"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Inertia.js v3</h3>
+                        <p class="text-white-50">
+                            New <code class="text-info">&#64;inertia</code> Blade directive, prop types and once-props.
+                            The v3 client reads the page object from a script tag.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-lock-fill"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Security Hardening</h3>
+                        <p class="text-white-50">
+                            Enforced SMTP encryption, mass assignment protection, validated query identifiers
+                            and password rehash on login.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-terminal-fill"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Console in CI</h3>
+                        <p class="text-white-50">
+                            Without a terminal the error handler prints a plain-text report to stderr
+                            and exits with code 1 instead of starting the debugger.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mt-4">
+                <div class="col-lg-8">
+                    <pre class="line-numbers"><code class="language-bash">composer require larafony/core:^3.0</code></pre>
+                    <div class="text-center mt-4">
+                        <a href="/docs/upgrade" class="btn btn-gradient btn-lg">
+                            <i class="bi bi-journal-arrow-up me-2"></i>Read the Upgrade Guide
+                        </a>
                     </div>
                 </div>
             </div>
@@ -701,7 +805,7 @@ url = "https://larafony.com/mcp"</code></pre>
                                 <div>
                                     <h5 class="text-white">Readable, Modern PHP Code</h5>
                                     <p class="text-white-50">
-                                        Clean architecture, SOLID principles, and PHP 8.5 features.
+                                        Clean architecture, SOLID principles, and PHP 8.6 features.
                                         Code you'll be proud to maintain.
                                     </p>
                                 </div>
@@ -719,36 +823,13 @@ url = "https://larafony.com/mcp"</code></pre>
         </div>
     </section>
 
-    <!-- Record-it Banner -->
-    <section class="py-4" style="background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);">
-        <div class="container">
-            <div class="row align-items-center justify-content-center">
-                <div class="col-lg-8">
-                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
-                        <div>
-                            <h5 class="text-white mb-1">
-                                <i class="bi bi-camera-video me-2"></i>Want to understand your users?
-                            </h5>
-                            <p class="text-white-75 mb-0" style="opacity: 0.9;">
-                                Record user sessions and see exactly how they interact with your app.
-                            </p>
-                        </div>
-                        <a href="https://record-it.eu" target="_blank" class="btn btn-light btn-lg fw-semibold">
-                            Try Record-it <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
                     <p class="mb-0 text-white-50">
-                        Built with <i class="bi bi-heart-fill text-danger"></i> using Larafony Framework + PHP 8.5
+                        Built with <i class="bi bi-heart-fill text-danger"></i> using Larafony Framework + PHP 8.6
                     </p>
                 </div>
                 <div class="col-md-6 text-center text-md-end">

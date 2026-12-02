@@ -122,6 +122,7 @@ final class MarkdownDocsService
             '' => ['getting-started', 'index'],
             'structure' => ['getting-started', 'structure'],
             'bootstrap' => ['getting-started', 'bootstrap'],
+            'upgrade' => ['getting-started', 'upgrade'],
             'container' => ['architecture', 'container'],
             'config' => ['architecture', 'config'],
             'auth' => ['architecture', 'auth'],

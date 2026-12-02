@@ -7,8 +7,8 @@
 
     <!-- SEO Meta Tags -->
     <title>{{ $title ?? 'Documentation - Larafony Framework' }}</title>
-    <meta name="description" content="{{ $description ?? 'Complete documentation for Larafony Framework - Modern PHP 8.5 framework' }}">
-    <meta name="keywords" content="Larafony, PHP 8.5, Framework Documentation, PSR, Modern PHP, Attribute-based, ORM, Blade Templates, Middleware, Type-safe, Tutorial">
+    <meta name="description" content="{{ $description ?? 'Complete documentation for Larafony Framework - Modern PHP 8.6 framework' }}">
+    <meta name="keywords" content="Larafony, PHP 8.6, Framework Documentation, PSR, Modern PHP, Attribute-based, ORM, Blade Templates, Middleware, Type-safe, Tutorial">
     <meta name="author" content="Larafony">
     <link rel="canonical" href="https://larafony.com{{ $_SERVER['REQUEST_URI'] ?? '/docs' }}">
 
@@ -619,7 +619,7 @@
             <a href="/privacy" style="color: var(--text-muted); text-decoration: none;">Privacy Policy</a>
         </p>
         <p>
-            Built with <i class="bi bi-heart-fill text-danger"></i> using PHP 8.5 & Larafony
+            Built with <i class="bi bi-heart-fill text-danger"></i> using PHP 8.6 & Larafony
         </p>
     </footer>
 
